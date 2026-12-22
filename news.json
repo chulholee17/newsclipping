@@ -1,91 +1,91 @@
 {
-  "updated_at": "2026-12-21T10:56:03.480821+09:00",
+  "updated_at": "2026-12-22T12:44:35.322871+09:00",
   "categories": [
     {
       "name": "증시",
       "articles": [
         {
-          "title": "[장중시황] 코스피, 외국인 매도에 상승폭 축소…5170선 등락",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPbzBIeVpzVzFNamZWWlBoQldwMWpvc3RJZlkxWjB3Wm1Pb0lHMHFPOVRlWDJ1a1dwbVN4T0U2TGc0R0dfaGRLRC1FaUtQOU9DdzFMd29QdTQzdw?oc=5",
-          "source": "브릿지경제",
-          "pub_date": "2026-12-21T10:45:00+09:00",
+          "title": "코스닥 상승에도 제약주 약세…담보비율 하락에 상환 부담까지",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14VTBEYXpQNXBVankyNFl3bTlFUnR4UzFiNW1kdVhmZzItREh4WWhVc1J5YkFoQm1JZG5nSG9TVV9hcWRtT0RHdEZ1R1Z6XzZPV3FXa051d3VmSW5EZWZLZg?oc=5",
+          "source": "아시아경제",
+          "pub_date": "2026-12-22T12:34:00+09:00",
           "category": "증시"
         },
         {
-          "title": "인터엑스, 코스닥 상장 첫날 160% 급등 [종목 NOW]",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoSmMwQ0Y4b0lmYldSeTdZRURmb2ZWZXZZTWpGUHBvbXV6ajdObEg4bmhKeUN4NEFoU2hJZkUtdlB5MUJsM2FjZWlNYkFwOUZXbU1kT25VV2F2Zw?oc=5",
-          "source": "파이낸셜뉴스",
-          "pub_date": "2026-12-21T10:41:36+09:00",
-          "category": "증시"
-        },
-        {
-          "title": "[특징주] 인터엑스, 코스닥 데뷔 첫날부터 8000원→2만원대 '껑충'",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHRTBpeGhIeXRTaDN1NDJBY244VlBxd2JwbXpzUldfWENCMTVEMG5kaDNvNTNqcFBBaHBpNHlDWm53ODJEal9TZ0lQV0JhSzVGU1g5eU5ISmFpd2dmTTJlZW5WMnlORk0?oc=5",
-          "source": "팍스경제TV",
-          "pub_date": "2026-12-21T10:40:54+09:00",
-          "category": "증시"
-        },
-        {
-          "title": "인터엑스, 코스닥 입성 첫날 강세…공모가 대비 167% 상승",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAtUEtaZ0puZld5MEY1RkZBSW9INUhEY1U0Z1hkQ2NYekk5YlpfVk41d1BwM2lLR2N2ZmFDbEs3VkZiREw0aDcwLUh3blEyX2l5V0VUU2YxQ0VScFVxblNmbVdpSTZHbE84Z3Y3NWkxaw?oc=5",
-          "source": "이코노뉴스",
-          "pub_date": "2026-12-21T10:38:14+09:00",
-          "category": "증시"
-        },
-        {
-          "title": "코스피, 외국인 12거래일 연속 매도에도 5,200선 등락...현대차그룹주 급등",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBoMEdUbXVQeUVBeU5yMlhIYVZ2N0M5XzExemVPVXlzRy01aEdyQW1DMXBVbHpDWFZhZWtlVE56M0d6X3RkSXk1YWFDUmpERklaOHc3Ym5QQlJfQkRORzhnb2JINkJZZFU?oc=5",
-          "source": "M이코노미뉴스",
-          "pub_date": "2026-12-21T10:27:40+09:00",
-          "category": "증시"
-        },
-        {
-          "title": "코스피 5,200 돌파하며 상승 출발…삼성전자 강세, 반도체 수출 주목",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1udkdhS3k4aXdKZUs0YWhkSWdhOGpJXzkySUdHZXBJWTFHR0RzanVHZXpPVkZuMnpXZUdGR0xPd3JoQTYySS1wY0dNTl92Z1dTQ29mRnkxQVJhQ2NkRjFCdVZZYzRHMms?oc=5",
-          "source": "제민일보",
-          "pub_date": "2026-12-21T10:24:45+09:00",
-          "category": "증시"
-        },
-        {
-          "title": "코스닥 상장폐지 요건 완화... 시총 상향 내후년으로 연기",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1OSng1Ull1ek5EN0l3OEVxT1hBaU1pSGQwanNkYkc4WUY0VlJXd2V2cFNJdjFXMW5vbTBQaFlWMXpnRVpmYUlINWlPaUZpcnREMV9wYmZOY2RCdTZIN1FSRTlYZFk2M05NSEN1S2p3?oc=5",
-          "source": "중소기업뉴스",
-          "pub_date": "2026-12-21T10:15:49+09:00",
-          "category": "증시"
-        },
-        {
-          "title": "[포토] 인터엑스, 코스닥 입성 기념식 개최",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5rWjRLWEw0Wkg2cjd6a3BZNEJkYVJPRndMMnlqdDEyQ0xEUkFoZUpURGl4UDFCTWVqUnh6TnE0bG94Uk01WW5rN1NFRVFKWVUzQ2RFX2VsbGZSUVZodmE1U3BuMnpCalNVd2lHTQ?oc=5",
-          "source": "파이낸스투데이",
-          "pub_date": "2026-12-21T10:11:21+09:00",
-          "category": "증시"
-        },
-        {
-          "title": "\"외국인 비켜\" … 코스피, '투신'이 사면 오른다?",
-          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fUUZKOWRBN0JfeXhEZmViMTFDWWNOWnV3b1YzNDQzMGN2b0lTN0VIMmF0OVFFSmpsNmIzbFJiQ3l2Zko1LUM5TE80bHdlekxZUFE0a04wNTNqWU94Zk55V1JZeVA0NmtwNGp1cVlPRTNhVHp6MGQtc1cyONIBgAFBVV95cUxPcmkwSFk1M2l6M3Y1M1U3N05jNUlEblRETUh1UXFwUnRJRDlZUzAyaHNQLTlYVDYxc3dJak54dmlyejg0N0U0Ty1iaG9xQVdLLW12WDNBNU1JUlNuQ3V1U1E0eVViTEVvMU5wWXNqZHJ0WmpnTVBiZ25ZWjR4MWZDNQ?oc=5",
-          "source": "뉴데일리 경제",
-          "pub_date": "2026-12-21T10:06:26+09:00",
-          "category": "증시"
-        },
-        {
-          "title": "국내 증시 동반 상승세…코스피 5200선 등락",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FbF93bmJFZHJpUFk3b0VhTGJ3d2ltLW91TzlrcGJqOE9QSENlOW9KRnFFcDB0dmM2NE5raVllUk1rSThXNlNZTXR5emlpUVkzdV9UV2lrNFBoamEtcmMwX203VGZjZWM?oc=5",
-          "source": "강원도민일보",
-          "pub_date": "2026-12-21T10:04:10+09:00",
-          "category": "증시"
-        },
-        {
-          "title": "코스피 상승 출발...변동성 속 '산타랠리' 기대감",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Kc25DWmladFpjTy0yVWE1eGJYZmppLUljcHhkSmk0TmdyZTRCTE04LUJoNXdRVGtfUXdVbU9oNTNTVl9NQ1ZfQUQtWmxSeS1QSnRyQWlWdDhqQ1o0R3c?oc=5",
+          "title": "코스피, 장중 5,200 붕괴...코스닥도 1%대 약세",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1CYVAxRXV4TzNxQ2hoQVVZVG9Nc3h0cVJOd0VmUzFxWU00MXBITU5TMlpraUpBZzhMZzBiN3JyVnYyZGdVY3hZUWRCbzNQMi1WQm9SOE5mN0p4UzJJdEE?oc=5",
           "source": "YTN",
-          "pub_date": "2026-12-21T10:00:00+09:00",
+          "pub_date": "2026-12-22T12:11:00+09:00",
           "category": "증시"
         },
         {
-          "title": "코스피·코스닥 동반 상승…코스피 5200선·코스닥 2%대 올라",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBWekhFQkdoQlN3ZWRic2wwZGRyNnVacW95T3N6ODZPVDd6UE4xUnNHdldSMUN6UGc3blZxV08xRXFTWlRKSTFjRkRDVld4c3FRUV9hTGNUU05acWMtTS0xSlZjclY2V1JnazZGU2NlSEhTUQ?oc=5",
-          "source": "인더스트리뉴스",
-          "pub_date": "2026-12-21T09:59:59+09:00",
+          "title": "코스피, 장중 내림세 지속…반도체주 일제히 하락",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0SkNLT3ZIZTBfV0tGNHZHbnktcFJ2WURIRjNCU2k4Qm5CZTdWdm9XQkR6RnZpU2dYZGkwbGs2SC01MjlXYWNneHMwLUlRU2piUDEycVVGdmxaZDFlaHFyMUxjaUlJRVk?oc=5",
+          "source": "연합뉴스TV",
+          "pub_date": "2026-12-22T11:53:00+09:00",
+          "category": "증시"
+        },
+        {
+          "title": "[오전시황] 반도체 투심 악화에 출렁이는 코스피...전날보다 1.7% 빠졌다",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5RbnlSX1dENU8xdDNOMEVTZnZEb05YMEl0N2xVT2hOcHpPN01hSm83d1owcmpPb09wVExZNU1EUm5HTm8zSzJSd2FrNnYzRnA2VkVzSVdZOFZYQQ?oc=5",
+          "source": "한국경제",
+          "pub_date": "2026-12-22T11:43:49+09:00",
+          "category": "증시"
+        },
+        {
+          "title": "코스피, 美 반도체 수출규제 충격에 1.49% 하락…5,210선 후퇴",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mMlVtVnZ0OFV6aW5vN3djanQ0Q2RTdDd0UFJQdnp0SXM5Vmx1N1hFLXdudUlyM3JMRGxKLXladTRLMUZROGp0UDRwcXZqVWNmdXJncldwUkRpOG9raVdxVFFqVm5feDJNa2tITlNOQXrSAXRBVV95cUxNNlhOR2poTjVEZTVkRTAtakR6WWdHWUNlSGhraEZOYXV1amJMNGhndVVCcUFlOE1Hc0huUGNqUk1nYlNSWUpEaU04N2lZdk5XUGRoNWlTRURnZXF5M2tYTFRtVUJsVDJjZzVHdGFnVGQ0M0dxSQ?oc=5",
+          "source": "산경투데이",
+          "pub_date": "2026-12-22T11:41:10+09:00",
+          "category": "증시"
+        },
+        {
+          "title": "삼성운용, KODEX 코스닥150커버드콜액티브 신규 상장...변동성 월분배 재원으로",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9yd2w0Um91b0drUjlCUmt1T0dDdTFZS3o4Zmlta3JGV21GcnNDdWJNREVrdHdFdVFHOGdsSnZfSTI2eXVaQXhFMGp5Tm1QRlhSVjNKTk9RTkRjSjZPOVNwMzY5NzE4Q0ZQMGfSAW5BVV95cUxNMy1pUDdyRUl2WGNMZ3FGaGxYQTMxc05MRHJNenlqQlh0YTZKNlE4ODdYR3dueU1tWkN2ZURMZGlIMDFNUTZfbERER2dHN3JFQVB2Q2ROclBqRnpuQzF6Um8yZlR6VVVNQnkwZFJZQQ?oc=5",
+          "source": "파이낸셜투데이",
+          "pub_date": "2026-12-22T11:35:23+09:00",
+          "category": "증시"
+        },
+        {
+          "title": "외국인 230조 팔고 개미는 90조 샀다…언제까지 버텨야 하나",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zcXI3YVBjTnVJa1Q3MzlZd0dDRG83MjZVcG1xMGdmUUxtel9OcFhFYWY5eU1rZ3JYY3dZM3hPLTBzVEt5V2VyZzNFeVdjdld3ZEQ4bE1UUkNaMWc5Yzc1Tm5Uc0I5SFpZ0gFuQVVfeXFMT05XZXFhLU5jT0hCVlppZGJrcV9Kemo5bXpGckZGVnZjX3dvZ3lvZ0FNOS1OMHd6aEs5NlM1SGkyaERNb1JkYVRRVzQ5Q0RMQUJwY3NnempRLVVDVjlKRkFGUzZHNHNhTEFiVnIxb1E?oc=5",
+          "source": "머니투데이",
+          "pub_date": "2026-12-22T11:30:05+09:00",
+          "category": "증시"
+        },
+        {
+          "title": "코스피, 장중 1%대 약세…삼전닉스, 2~4%대로 낙폭 확대",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5aW5kNGp1cm1lS05ZWHlIXzhqUjAyYlJwVUxzaFpma3VjQ3ZJbkxWXzFZRzFoQ25kU1BXb0NKb1BUTFFKSXVjbDhuZEdzVVVORm5NRTIydFI3YXPSAWBBVV95cUxQMmVNQ00yWGpmU3otSlQ5X3VvZ0hoRE0wT2xEMUxmVXRqR0lBaW9pdkYwMTVJNjNLWTJRR3pFSUdHNlQ4REQtUTVYcEZ4V1lhVndFdEh1MTY0NmZjMW95aTA?oc=5",
+          "source": "연합뉴스",
+          "pub_date": "2026-12-22T11:29:46+09:00",
+          "category": "증시"
+        },
+        {
+          "title": "[외환] 코스피 약세 속 소폭 상승…1.80원↑",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05VHFoY2VxMndaSFctTGFvQkRPQ0hLMV9hUjQ1YWpLVkFhVTJyc3k5d2hPcnB1SFZVdGNOQ0hXb0R1RTdvVkdmS3pWTXc0dlF4YnhpNjhUeTVQd2R0NU5ra3pxazh6RHJHVlBfWG5HdEXSAXRBVV95cUxPTjZ3UVVoTV9RRkJDTU5MNHpKeDA2V3NxakJrVGR5dGVpcEVNMWxIWDVDZ2tiM21YR2VJT0JESlhCSDlTYkR1dnIzYlMyYUdWQVRNRkU1U3FDckpzMDZRUnhtdEFneHgtYVVOU2tSeGRoY0F5UQ?oc=5",
+          "source": "연합인포맥스",
+          "pub_date": "2026-12-22T11:29:39+09:00",
+          "category": "증시"
+        },
+        {
+          "title": "[2027 경제정책방향] 코스닥 승강제 상반기 윤곽⋯'주가 누르기' 예외 요건 강화",
+          "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE00Q01lQl9XNG1oNWE2Y1FzNkh2VkROTE1ZbkhCT3ctRFJaaXBmd3lzcEFEaXQ5TmZta2F1NFB1SGszNXFYSEhkZm1kQQ?oc=5",
+          "source": "아이뉴스24",
+          "pub_date": "2026-12-22T11:21:19+09:00",
+          "category": "증시"
+        },
+        {
+          "title": "[2027 경제정책] ’코스닥 승강제’ 상반기 윤곽…상폐 기준 구체화",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WUVpfRkx2UktrQjhuQUFPNHZ4b3J5MUMzVl8zWGx2SllNT0tma2FMMkYydGppTnkyUkJNbTFfTUcxUEtZWGs1c2lJUFo3YnNzRlB6UDlmcUxmQlNucHRHaUxNci1PSnc?oc=5",
+          "source": "연합뉴스TV",
+          "pub_date": "2026-12-22T11:06:00+09:00",
+          "category": "증시"
+        },
+        {
+          "title": "삼성자산운용, KODEX 코스닥150커버드콜액티브 ETF 상장",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5qN3lWajRyZ3NPM3k0c0xmTGN0YnA1Wl9CNDlmbDM3VlVIdEEtTVlaSG13WVZOTlpEVm1hR0EtNHJiSGFLVVdGVkdLUVFRT2tPVFFVVVJSd0JPUHY4WXJrNWNKd0VubWRwcGRwSkJpd2JTMUVseVdZaUJR?oc=5",
+          "source": "로이슈",
+          "pub_date": "2026-12-22T11:02:43+09:00",
           "category": "증시"
         }
       ]
@@ -94,87 +94,87 @@
       "name": "환율/금리",
       "articles": [
         {
-          "title": "[기획] 왜 거꾸로 가나…이유는 가산금리와 포용 금융",
-          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSLTFqWEhpdVV2VERkUHVhWVE2S2RvWkhRMURYZ2w3dHV5T2FxSkRadVNvRmtpZklxOHNmeWwyY0ZQUE9NOEdQdXRqcUFSUURDVjBvSk5ENUFYUVdXc3RjTkw0eEM?oc=5",
-          "source": "매일일보",
-          "pub_date": "2026-12-21T10:46:28+09:00",
+          "title": "원-엔화 환율, 소폭 상승하면서 827원 초반대 기록…달러-엔화 환율은 PCE 앞두고 161엔 후반대로 올라서",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBRUTFRckN4dk5SQldnY2k5a3NZMkE5dUdERVB4aTVJTXdTZXZVa3V2anNSTjVVRHo1bFZXVkdnc25vcnho?oc=5",
+          "source": "산업일보",
+          "pub_date": "2026-12-22T12:38:47+09:00",
           "category": "환율/금리"
         },
         {
-          "title": "日 기준금리 1.5% 시대…부동산·중소기업에 ‘고금리 후폭풍’ 우려 By 알파경제 alphabiz",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLSWN6MzYxaHJHUlVUNC1QUzJVRmVscXY2bnN4WXpZT050NV9Qc3dhRGRDUjJSMExyNTZ3cnQ3MUdXNDNaNXc2enpGWmdOT1ZsTjJ6VUpHWGloSlQ2YUZXam1zcWgzNDVNQU95T0VsUTA?oc=5",
-          "source": "Investing.com 한국어",
-          "pub_date": "2026-12-21T10:25:00+09:00",
-          "category": "환율/금리"
-        },
-        {
-          "title": "중국 인민은행, 사실상 기준금리 19개월째 동결",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9tVlFzcDNkMEY5NTRsT0VSVzBlWFhNcnlIdDJVRTU0Vmk0ZXBhcEVnV21ndFQwZmhRTzlnZUw2elpLa2lES3M4TXpNczdDTHdibjJGWlZYMkoxVU1IQ0NxempNMkhubnlLbTRieGJ4cHJuNjQ?oc=5",
-          "source": "마켓인",
-          "pub_date": "2026-12-21T10:12:01+09:00",
-          "category": "환율/금리"
-        },
-        {
-          "title": "[속보]중국 인민은행, 사실상 기준금리 19개월째 동결",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRXhXeE5jTTFsNDZBTVk4N3l0N3VRbmh4djZENDNIRWVpTDlaU2tvUTVNcldLVnU3LW5HX1BuZmZRam81SUtiRWNfQm5sZldCckJ0N0VsUlk0R2JXdVg2cHR3V1VBU1pRU3c3dXIxUWJMZzUwLXlweGxxMzFLQTJ5TA?oc=5",
-          "source": "이데일리",
-          "pub_date": "2026-12-21T10:12:01+09:00",
-          "category": "환율/금리"
-        },
-        {
-          "title": "[속보] 中, 기준금리 1년물 LPR 3.0% 5년물 3.5%…19개월 연속 동결",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jdU5hcEplR212cDVlMDJUcTdYOVAwTWp5THJMYnlaVG5SZjJwNDVnZmJ2OWpUNnBZczN2d0Fydy05T2hkMW83V2psTjBUbjVzb01RZ2NoXzhENHVrV182a9IBeEFVX3lxTE0zUnB3dk1Bbk42TWdId1VEdnlMZ3ZjQXZtU2JMRHR0eWpOamU5VlViWmhydFRTNVJ3Vmo2TG9TYkJHZ2JGWVFtd05tZDM5bjhUczBIUVBlaUpCc2tudUo5U0RjdmFxYlVEOUtPel80LTdvX0cwTXpIMg?oc=5",
-          "source": "뉴시스",
-          "pub_date": "2026-12-21T10:02:27+09:00",
-          "category": "환율/금리"
-        },
-        {
-          "title": "[2027년 日 통화정책·금리·엔화] BOJ 추가 긴축에 금리 2% 시대 열리나",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TWlZSNG1FZkhPaTd2cmtwQW9iV0VtY04yd2JVaHBfMGN0MG1fVnNGanotTVlsQUI3WE5hSkpubHB6Z1ZnMV9kdkphNDE3VVhCOGtBZTIxOVVYQlpvRGpSbXdXejVSYTlPWUVpU0hnWkY4Zw?oc=5",
-          "source": "KB Think",
-          "pub_date": "2026-12-21T10:00:06+09:00",
-          "category": "환율/금리"
-        },
-        {
-          "title": "엔화, 美 금리인상 전망에 1달러=161엔대 후반 하락 출발",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9peUQyclpLbTY4cV9NR0NCUXhpM25McG1CdVZNZTRaZEtnQ3pVa2xzWEdubU5aTXQ0NzhLMVFEdGtVb1ZmcFJuT2d4LWliVFpuY3lETVlDX2JDR2s5c2NUNNIBeEFVX3lxTFBkQ09HUXQ1d3lITlNYYVlxaWJPTjRpSnh1OGdTRDM2RlFFRC1tdEh0X2NWbENIeWdLTTlwMTl5TFFEQXpLbmlhQzJlamFUZGtaZ1BnM196ZGtZU1ZGMGtyaVM0MnI1MTgyb19NSHNkY2xyZXc1OW1BVA?oc=5",
-          "source": "뉴시스",
-          "pub_date": "2026-12-21T09:57:47+09:00",
-          "category": "환율/금리"
-        },
-        {
-          "title": "원·달러 환율, 4.1원 오른 1342.2원",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWWNzQnlmUGNRLV84dUZ2LUdNYzlFVjdHa3BIaDFEbzNIRi1vODh4TXRvVGNUX2hKM0taZ1plZ09mamhXQzdfMEZVd3R6c0pFRUN2TWJTZUZrUmVVcGFjRTdpMmlzd2lTQ09fRkIxOGdoOTZPM213eGhzUVFLYWxSZ056dkd4QdIBmgFBVV95cUxPOVdyeWZoZXdqc2x0UlNHV0IxcDZBUVZUbkpKMFJhVEgtbzU0RnlWd3laMFB4R1lrVVRSbGxxWllxU0gxZDgwZDBfSVQ1aTBIeUpmU01uX1Y4eDI4TS1walhNZUQxLTc2eUdGWVhsN1M1bWtzOVpaLW1WUWxaVHp3MTJKeWI5QjU1NVFQUnM2VFlFVURuc3lnNDRB?oc=5",
+          "title": "한은 “금리 1%P 오르면, 3년 뒤 이자 부담 큰 기업 자산 2.9% 줄어”",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOXzdaZmVxWTdJcVB0OFFVdHBlYXE4MFFHcUFlTG55U0Q4M09ZbE5VaHFwa25JNnRUTnpUdG04UzZKdTBsZ1JwVmliM0lCVTd5OVAzVG5LWE5BUE9tMXJBQnJST3VBRVd1SmNvU0Q2OUZnVnZORVduME1ObjNOQmhLMU92Wm1FQdIBmgFBVV95cUxOME81aTIxNTE1S0xTY3NmNDVZajFkYVlVa3NaV2o2SzhRQUVEQW8yNWZZNFgwakI4WHF0bzRzMHE1cjVvOE84N3p0NkpRTUVrVTVLNFZWU095SGpmYUZaRnpta3VoelNGa3EzRGlfaS1sOVY4TmNoMFUtOGx0bDdDYm9LLV9LcFdUX1hSekJKU2d3a203VlA2dXpR?oc=5",
           "source": "Chosunbiz",
-          "pub_date": "2026-12-21T09:40:00+09:00",
+          "pub_date": "2026-12-22T12:01:39+09:00",
           "category": "환율/금리"
         },
         {
-          "title": "환율, 1340원대 초반서 등락…유럽·日 금리 인상에도 강달러 지속",
-          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBGRTdvaHhnRWNpQVRtQ2xRMXQ3YnZNcHFaNlNmSEMwRHVSaGtDSzR0UVk5UVMtOFN0U1d0NzFCWGxRVmRiTm9EMlZMZ0xHZkoyMFhhcDUtVmtLeG5OdFE?oc=5",
-          "source": "뉴스투데이",
-          "pub_date": "2026-12-21T09:33:00+09:00",
+          "title": "반도체 호황에 금리 인상 효과↓…상장사 부담 절반 넘게 '급감'",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WcC1MRHQ4eklGZkZrTjhzTHFvT2ZsaEdsQ3VqcEd3Z2tMekw0Wllia0Q5am95dDVMTVJXOTRwRUh6SGdTWFlaTUdkZHV6MGEzX19Jeg?oc=5",
+          "source": "뉴스1",
+          "pub_date": "2026-12-22T12:00:00+09:00",
           "category": "환율/금리"
         },
         {
-          "title": "원·달러 환율, 오전 9시 기준 1343.0원",
-          "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOS0xnTXVLT3lCY2lESTdwaExDSW1tTTRDcVRQNlV4cTJOYnBGOGctVHl5LXpQWmd0YVl4VUNZMGoyNWJBeHFKT3g3ZThGZXdqeU05Z3gzV1RoUnIwLVNLWVdtczNDTTVTc090cjNuTmw0SEIyTUIzY0JseU9aOVlFUkUtbS15VE9mUU1KRl9uZm5NMHVveFJvemRTVVpEelNXandoZHRYeWpGWU9iZ3dKQWhaUDk3dFBuN2ZIdUZtQUg4aFlOdE5PTmxMOW5PUlg4UzN2VHJOZXZzNTVFenpURERYVQ?oc=5",
-          "source": "데일리안",
-          "pub_date": "2026-12-21T09:33:00+09:00",
+          "title": "'금리인하 기대' 미 10년물 금리 5달만에 최저…유럽국채도 랠리",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5zZmxXVkE1NjhvdEx4ME1YTHhtSjNBM3JHckRFa1I0b0RvV3VhTllkRlc2LWFEVVo4bFkyVXV2MENkQk1lZFhaQ3UtNUZ3LUF0?oc=5",
+          "source": "매일경제 마켓",
+          "pub_date": "2026-12-22T11:32:20+09:00",
           "category": "환율/금리"
         },
         {
-          "title": "[외환] 지칠 줄 모르는 수출…1,340원 초·중반대로",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE51c05tSl82V3Q5SUdrS2Ztc1ZqcHdnTkJOUjBveGZsLU9JamxqRVd5czlDS0x4WTFlVWw0LUQ0UG82MzFSdThfWTZELVBfZHZSLWs5QnVITzVBSzhCcTN0ckwyeHMwWHVVSENscGozSzMwdw?oc=5",
+          "title": "[외환] 外人 달러선물 순매수 전환에 한때 1,340원 위로…6.40원↑",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9GYXg2WlhqanM0SWZ6VlkydDVmM0ZmN2cxX2ZGbEhGNFI3V3AzWWlQa3oxRERwaGUwTy1xdnV1dlRzRlJ4dmFmVXZkN1BOTlJ5ejViSlpwZEF5S091cXQ3UGp6Vk5vOXJwM1VDd1NHaEVnUQ?oc=5",
           "source": "KB Think",
-          "pub_date": "2026-12-21T09:22:55+09:00",
+          "pub_date": "2026-12-22T11:14:42+09:00",
           "category": "환율/금리"
         },
         {
-          "title": "[오늘의 원화] 달러-원 1,342.0원 출발…전 거래일 마감보다 3.9원 높게",
-          "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XdUtNZlNQWmd4U3hZTjVUVDAxcXFVendvNTQtTVlkVFFIQmtXNndBQ293MlFxY3hJeW1SUjJwTmNPRnRISGJVd2hlSDkwRmFHOURkQzNzajE?oc=5",
-          "source": "토큰포스트",
-          "pub_date": "2026-12-21T09:20:09+09:00",
+          "title": "[2026년 금융 10대 뉴스] 금리·규제에 달라진 금융시장…기업대출 늘고 증시 출렁",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tY1g1VEFmUVA1dlFmaDZvWmlDNlJNV3J6VDRRSDN5c3FseXU5WWhkV3NHUm5VNk5qZ0kyMFJUOThGbGoxZS1IZmdmSnNSNFlsLVgtSHhLZGRaeU5SLUhQbV9aTGNlTlpLR3JJ?oc=5",
+          "source": "대한데일리",
+          "pub_date": "2026-12-22T11:12:01+09:00",
+          "category": "환율/금리"
+        },
+        {
+          "title": "\"100만원 빌리고 월 1만원씩 상환\" … 정부, 서민금융 '3대 프로젝트' 가동",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5Cc05iVmZsQzlFZ1Y4b2YySlBNVVFHZ1F3TzNxSUZuVzQxMjdzeDN2d3RiUGJtZWZZUXkyMklHeFdDZE1zeFN6VFRjRHlNVUNhWEQ4ZkJzMjMtT0RtT01JeFFzVGxKdkNKelFiZURyVDRJN0Q0cHEzMmMtb9IBgAFBVV95cUxPaGo5ZjlVdjlEUFFmejFCZ3Z3VFFZTVV2QWFmd2tpSE4yUC0xc2tWVmQwYnFoNlZMRVBOT3h6cFN4aTJWT3hfVTA0X3huOHQ0ajF6TDFOb2Ryb19Fa3FwRUVlX09rQ0U4blVtdDZ0dGRPQTEzVVNSc2p2QUppMV9NbA?oc=5",
+          "source": "뉴데일리 경제",
+          "pub_date": "2026-12-22T10:45:14+09:00",
+          "category": "환율/금리"
+        },
+        {
+          "title": "[환율 전망] 원화에게 독립성이란?",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80Rk4zbTRESm93RDdqd1IybGdZd2RMTk1aRWE2eU5wQjZqLTZkT0Q4Nk8xWG1fdTc3WUR5LU5DcG52ZkppT09nVjVRRzBoc1JwZFl5TFRtZVFsY0FzOEZuRg?oc=5",
+          "source": "KB Think",
+          "pub_date": "2026-12-22T10:28:50+09:00",
+          "category": "환율/금리"
+        },
+        {
+          "title": "환율 1332.4원 마감…WTI 1.21%↑, 국제 금 1.14%↓",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB3VmxiZEFtX0hzQ3NZR0djdTR2NzlJc05RYUlxX0N4c0x5SzNIZWFfUFhxVWJzSU8tMHlBVXgtSUdoUENvSkgweGdYX3pSdUZZQV9PVGVrQ1poTDdjb0pJLUY4cTNLWmYwVnc?oc=5",
+          "source": "중기이코노미",
+          "pub_date": "2026-12-22T10:25:27+09:00",
+          "category": "환율/금리"
+        },
+        {
+          "title": "올해 5% 훌쩍 넘긴 은행 가계대출 금리…새해 6%대 오르나",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4wTlFCWlZqZlliNHVRWWgyaFpsdnozdkhnWUJDQVI3ajd5R3NCR0pLZ1V3WUZLbEFMODZpT1owVWpkWVY1bk9uRy1PbmtnWEZIOERfUExXNjN0Nk1XUUdha9IBeEFVX3lxTE5Rb1hLWXpCeWNiUEZZYWowN0k3SjBhR0hVeElTR1JuRTlZRFZ1NFlzRy1oN1R6VHREV214SnROT3ZsR1dQSFlLRlIzWTBfOFh2OEpsRFpsYXN5eF82SjRMZXBteWtydDE2aGtjNXdxa0VEN1dOd0I1aA?oc=5",
+          "source": "뉴시스",
+          "pub_date": "2026-12-22T10:22:16+09:00",
+          "category": "환율/금리"
+        },
+        {
+          "title": "RBA 의사록 \"현 금리가 경제에 미칠 영향 관련 추가 정보 기다려야\"(상보)",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB6enBFUVVhdlF2WTFvWGhsc1FydlltZ0E4Qm5CMi1pUFMyeWNGNWFvOEhLaTRRXzR6eTdqQUdUSm9CbUpMdUlhYU1tZzV3TENPNHNTZnROUVMxTlNJSXBpV3JRRzM3RVZTQklTd3pzM2V2Zw?oc=5",
+          "source": "KB Think",
+          "pub_date": "2026-12-22T10:20:23+09:00",
+          "category": "환율/금리"
+        },
+        {
+          "title": "가산금리 내린 만큼 우대금리 깎았다…웃지 못한 대출자",
+          "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1KQUowRWoyRE5iamtGWHQ4Y1lZbm5ZVUJpNUFjMG1FTTI5cFdud2RnTGp2N01kWmFsSXppSmQ4VEZmcDhJRVdVX1AwQ1NtclNKbHc?oc=5",
+          "source": "매일경제 마켓",
+          "pub_date": "2026-12-22T10:17:08+09:00",
           "category": "환율/금리"
         }
       ]
@@ -183,87 +183,87 @@
       "name": "부동산",
       "articles": [
         {
-          "title": "부동산 가격이 하락세로 돌아서면서 현금을 보유한 사람들에게 더 많은 기회가 생기고 있습니다.",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWkxNVFBzSzI5UnNfQ0QzWTlJSWFNSERhcW5oVHBZS0YxdVU1Z3NvZGRXeGdIZE9zLUlxZm5oT1R5Rkw2V2tRaWJTNHcwdk9zT2VPNXZ5VnlTQWN3c0N3NEI2NTU1V1BkYnBLYy0wajlWUjJaYWo5OEc2YUpkYk92T0ZUT2k2dUw0a3BVR3M2RQ?oc=5",
-          "source": "Vietnam.vn",
-          "pub_date": "2026-12-21T10:39:32+09:00",
+          "title": "서울 아파트 11월 매매·전월세 거래 모두 감소...매매·전세 가격은 상승",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9WWXNiSzNIdzI2emR2ZU1aRGpkUXMzeDBGY2VwajFESEtSZklfUWZscjBaNVRMZk9kTDRDSUZWRVlNU0xLWGVkdzFheWtfQlBmVm5adWsxYlUyS01yVVVvZ0daaGZyb1o4?oc=5",
+          "source": "레디앙",
+          "pub_date": "2026-12-22T12:34:37+09:00",
           "category": "부동산"
         },
         {
-          "title": "아파트멘터리 가격 정찰제로 키운 신뢰, 장관 표창으로 결실",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlT0QxMldjQXhTYV81UGhCYTZBOTc1ZWhuN3N1bGhrNDZ5MGV0bkRsSWpoa1o3Vno0akxUOUhaeFZRZS1nVW9pTmV0cE9FT1hQM19SREV2TnhFaGd6MGZLdmhfUkppaUdBbXlYVA?oc=5",
-          "source": "ER 이코노믹리뷰",
-          "pub_date": "2026-12-21T08:33:27+09:00",
+          "title": "강남3구 아파트값 하락…중랑·금천구는 상승",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRmFkWl9HckRjZzF0em5TVTBRZ2xWWTMtZVhKY3dRZlY0MVluaWtHeUpGZkhjVXRXVk5aOVpJc19aUi1MSnNsSlB3S0lETUgwclhpYVlseGhxeU5QekhUV1RySEV5VHN2dFQ2VHgtRUt6VC11aU5PYjhyeXkybWZXOFo1T05ZZkxXUDZWU9IBoAFBVV95cUxNNkMyYTVOQUZ4YjhDaWJ2Q29iZzd1bHBvakFJYzFoQUlQWFVueWhMYURDNHdIR0RyZVU4S1QwcDVCT2pKOHp0NDl0ZXV3anpQQnhQaHZqX3pRR3p3emtGRnVmdTR5THNRWF9UMDR4SlUxNThWYzFkZm9vZEdtWC1Vb3lmak9HNTg5c29rTVZtX2hRZ0cxalFIOTEwYzBzS0w1?oc=5",
+          "source": "Chosunbiz",
+          "pub_date": "2026-12-22T11:40:00+09:00",
           "category": "부동산"
         },
         {
-          "title": "전남광주 아파트 매매·전세가격 동반 하락…매매 4주째 내림세",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yZ1R1alpoWEpZdlJ2TkVvR2NlSGJVaE9LTEJxcDZ1bmI5dU9NWEpXRUwtREJDVjBBWlhCSVRXS084ckY1OFNwaFl5Umk1aEo2ejFveVE1ZFhfNTFsVVkwVnVuUXpBQVNfR0oxStIBcEFVX3lxTE42M3RtNnhkYWY5UEkwczg1eW1RU2V0VnB0UGtPR3hSbzBTTlE1NDFZbnc4RHc3RHJuaUE2aTJsUThnSm5MWVZBVFBMQVpLaGc0andIRlBFdVVZbmhZbm5SalBqSFZQaXpqRHVmZl9tNEY?oc=5",
-          "source": "남도일보",
-          "pub_date": "2026-12-21T08:06:00+09:00",
+          "title": "서울 아파트값 1년 새 13.31% 상승…최근 매매가격 하락 전환, 거래량도 뚝",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5XdFdRM1NzTnNoSU9iYzNaTkJTc3AzendwY2p1UEhQWVR5cEVoT01feEpIREs2cXdQbXdzZlI5aE5TZ2NiTVBuY2dJVk4yczROSTd1czNHTjRqemZDMWxoc3JiS2J2eWta?oc=5",
+          "source": "키즈맘",
+          "pub_date": "2026-12-22T11:31:35+09:00",
           "category": "부동산"
         },
         {
-          "title": "서울 아파트값 낙폭 두 배…송파 0.76% 하락",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1VRV9OTWt6M2tCbUc1RVhEbGJOUndEdDZxc1kwVzdxUzVGVjduRFZrNFplR0tiMFN5amR1R01SbThnTHlBQXpSLVF0VldlbzA4ZVhKUnQyWmhYcWNkWkhkWWRZZlpyTDg0clE?oc=5",
-          "source": "컨슈머타임스",
-          "pub_date": "2026-12-21T07:59:16+09:00",
+          "title": "11월 서울 아파트 거래 27％ 급감…강남 상승세 둔화·동북권 강세",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcVVmYV95UkNCYkZuODVLME5oYldPMk0xV2ItSjFMVTFhYUhSZkVjSlNoOVg5U2NfcVBjeV93SGJLUjRLRXhzZVh0c3pVVW1nckN0NXprSGFzTDVWSVY5cVVaYi1OR2JMaDYySFltM3F5NUoyOVl3VzBnNkNWWkVrX0JodnZnQQ?oc=5",
+          "source": "미디어재단 TBS",
+          "pub_date": "2026-12-22T11:19:00+09:00",
           "category": "부동산"
         },
         {
-          "title": "아파트 시장이 새로운 국면에 접어들고 있습니다.",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBJVXIxUHIyMzI5ZE42WlJQVmN5VFZTdlNRSWN2VUYzR3pBQ0kzNml0N1N5cWtBWjh0clJLQlZTVU9xbVNzallsdVdHREhsMk4zeFVXNzl6Ni1HS3RSOTdOdlpVOEhQNHF5WUFOVzdKZXRuV2tjSHdEdzhHR0FnUQ?oc=5",
-          "source": "Vietnam.vn",
-          "pub_date": "2026-12-21T07:58:48+09:00",
+          "title": "서울 아파트 매매 한 달 새 26.7% 감소···고가 거래 비중은 확대",
+          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1uV3dsZ2pzb0hpMXdjLVlDeERDZldUalB5ZGROaW9qMFItZ2pqTzFnMTJYeEhMRmpNbDRRVXgxT05WdG5SUXdsTWVZUDRJTnQ5UXJrWDlzU3ZSdElJbHdIX1VyNnhhSFY2eHc?oc=5",
+          "source": "서울파이낸스",
+          "pub_date": "2026-12-22T11:06:24+09:00",
           "category": "부동산"
         },
         {
-          "title": "강남 아파트값부터 흔들.. 서울 부동산 시장 급랭 > 뉴스",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB1TTlhRlJUSy1aMU1rRzFQVHQtMFFGNTE5c1kwSldBNVZNWjF6Z0tDWmVtX0pVbjVrd3hFbVduTzZhWUFlYlpuYk1ldmJCVElRd1hfYTVNQ2MxSFZNcW5EclFKNUt4M2JoZDhBWA?oc=5",
-          "source": "지데일리",
-          "pub_date": "2026-12-21T06:45:00+09:00",
+          "title": "[머니톡스] 서민주거 강조한 주거안정플랜…연착륙 조건은",
+          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hY2swbmh0NkhKdVBaazd6UGRNZXdKTEQ1NjFmOWhhd2ZxN2N0UERhM3JkZ3dFanM0NFpEWWUyT0p0anJFMEYtZjgxUTBwWVhzS19WUVBqcVFlaEXSAWBBVV95cUxPdzNZM0lwR0hiRjF5bEVmQTBCbmE4MDloNlpPR3pYa1o4ZXFCTWp0a2RIam82VHZlMmtTdGxIYUZ1QWtHQnVwcTRjZTFJLVc5eGowTmFJQ0hnYUZRQTRBbi0?oc=5",
+          "source": "연합뉴스",
+          "pub_date": "2026-12-22T11:05:02+09:00",
           "category": "부동산"
         },
         {
-          "title": "97주 만에 서울 아파트값 꺾여...강남권 넘어 외곽 '흔들'",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeENjZUtaYTJGM05aXzYtRERzNU9DM1VRWThkNjkyVUpuaFFZaUR1NjBKbnhnMWhpQTVoMEJzdDgyQlMxR3ZGR1pmUGFYODBIZ0FaZ0k0V3dVUXJicTZJWmh2QldKV1RjMTZDQjFiWmdfV3dOdWY0RTNXblRSaFh1bA?oc=5",
-          "source": "이데일리",
-          "pub_date": "2026-12-21T06:18:56+09:00",
+          "title": "10월 서울 아파트 매매 실거래가 1.09% 상승…11월 거래량은 26.7% 급감",
+          "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1uUHVyVFVMUnBQOW10VE9FRE5mS0EtOElZR3R2WmV6TzdvREZSM3J0bG02YlhKZXgxb2tPN1k4M2diTWgy?oc=5",
+          "source": "국토매일",
+          "pub_date": "2026-12-22T10:48:00+09:00",
           "category": "부동산"
         },
         {
-          "title": "홍콩 사모펀드 PAG, 中 부실 부동산 시장서 ‘황금 캐기’ 가속",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQmxSTjBGaTBzYzE0RHhOc25lYXhnYXFaUXF0MjJCRWFhNjhLY2E3VnJ4VWpXd29EeVowOUhfNHpBZnE0bnVsZ0ZrWmJDU3RhaHV6TEJYcElUcEpadE0wOWNlTEVUdVF6N1F3b1BTOERwMXBVaHR0M3FUQkltVGI5ZDRn?oc=5",
-          "source": "글로벌이코노믹",
-          "pub_date": "2026-12-21T06:15:00+09:00",
+          "title": "中 부동산 대기업 주가 줄줄이 1위안 붕괴…'2차 상폐 물결' 오나",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1qUVM3bFlmTjhVSU96U1p4eE84bXI1eFhyMkZvMnR3SklUWFhyeTM0T2lxdEtMbE9fTEZITWtQOVVhc3U3bnlVaUE1MmVvMV9hQzFWRk1YeGt6QVdjd1llRmJhVW9EcUhR0gFuQVVfeXFMTng1dkNhS0hkS012VkJON1RzYXNnTktjdmFSNk9YaUt0ZWtBZklVbHFwamdpa1NoR281T3p2cEpLV2gyWUxrY0dyaUEwTFlsbm9pc3VHZVdKdGtVaHJPNmJGZmNkSnByem1UN2Z6eXc?oc=5",
+          "source": "머니투데이",
+          "pub_date": "2026-12-22T10:47:55+09:00",
           "category": "부동산"
         },
         {
-          "title": "한국부동산원 \"서울 아파트값 3주째 하락\"…송파 0.76% 내려",
-          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBDUDh3amVBWUwwNE9FTGVpY2gxckVIRkVqOUVkM2h1bDhMOTZxd1E4dlRjcGZOR2VGRVNkMnh0YzE1a1FvTmhNMXlQVHY3NklUdUxsVHhpdURTWnVnQ1U0ZDRzOVhuRHV0U0JNeHFMOTdrY0ZRbHpz?oc=5",
-          "source": "AMEET MEDIA",
-          "pub_date": "2026-12-21T06:05:00+09:00",
+          "title": "서울 아파트 3287건 거래 절벽…강북 신청가격은 올랐다",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMcFVxSXhkOTViYngwZTVueHlNaTZ2c2xlR2J6NS1qbUdoYVdtaTEwUV9zNWpYX0JRV0Q4SzlYdUtzSzdodXhDUk84LWJsQ2d4OThVdGVXckxMQ2M1WHYzY1hrNGtiLTNQ?oc=5",
+          "source": "자본시장뉴스",
+          "pub_date": "2026-12-22T10:30:00+09:00",
           "category": "부동산"
         },
         {
-          "title": "4억 쓰려다 41억?…'0' 하나 더 쓴 경매 대참사, 수천만 원 날릴 지경",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oaEF3WDlsUFNlOENFb29tSDRMdFZtcHBqUHhNbkE2elVJSHlzSElqYTA1UWtwRlNJTnBHWmJodzJ0cE9BMFo0WGFVNFp4MzB4N0hRamN3YWF0MjQ?oc=5",
-          "source": "뉴스1",
-          "pub_date": "2026-12-21T05:20:00+09:00",
+          "title": "서울 아파트 ‘거래 절벽’ 현실화… 강남 주춤한 사이 동북권 1.59% 상승",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBzQ1RVVU91YTBfTGFhUEg1QTNYVFNQVTJIZG1VNVcxQl9QVTZmOUY1Y3JGX1JsMXk0dldxUHB5TkI3UnBSdF9HRENBTWRCNk4tSUdrN2hvRVVNbEQyV1V4NGx2S1BTZlNjUEVPSFFLQ0dHQ0nSAXdBVV95cUxNSzJGYlZtdUx5STlnellteEcwY1o4bm9ScUs0cE9Delpia3NKY3dQZElOLUdZaHo5YUg4TmdjNUdIY3FkQ2xRSE5hSzJSYUt0b3VETDAtN3RUSldkQ0ZmRHJOenNXdXFUYUJXUVRKaE1DWk9uV05FNA?oc=5",
+          "source": "핀포인트뉴스",
+          "pub_date": "2026-12-22T10:04:50+09:00",
           "category": "부동산"
         },
         {
-          "title": "서울 집값 꺾여도 전세는 97주째 상승…내년 입주 물량 줄어 '전세난'",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ib01tQlFWNWN1Vko2TEFGUWtkRmsxSDhTNUdIdkQ2SEJ3ZmVTb0xxVnl6TzZnMERIMXRZU2tpeDAwSXg2VmVnVFp3WF8xLTZfU0JMYVRQMUNxc28?oc=5",
-          "source": "뉴스1",
-          "pub_date": "2026-12-21T05:05:00+09:00",
+          "title": "11월 서울 아파트 매매 거래 26.7% 급감… 강남권 둔화 속 동북권 강세 뚜렷",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGbXNQbmdPUEFnZVBwaTA1NW94WDRpQTRadUF5aDhmc3FwbkU5X25OY0h0enJoYkxiTGotOThuaTRtejlxUDhHa2puTkpvcDd6MVJMc21RZGQ4dUJ5dG41SHBCZjNtMFNUUG9zMw?oc=5",
+          "source": "파이낸스투데이",
+          "pub_date": "2026-12-22T09:30:13+09:00",
           "category": "부동산"
         },
         {
-          "title": "주요 법률 개정으로 부동산 시장의 \"막힘\"이 해소될 전망입니다.",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOd3FuS1B0RXRyT1dPWGhIcUp2NFRIUnpnVUxDUnBBVXQ3bkxOVmh6N3VZdlkyNDVqT3hmSE45SzRnLTh5QWNDY1F4NzdXRnJXYzd1VzFJUjRLTzVOREladUFEVmM4M1dDdUo5RmdsRDJCX1duU0k3Vk1mdDlDamZVNldnLVdiTkE1eHJF?oc=5",
-          "source": "Vietnam.vn",
-          "pub_date": "2026-12-21T03:20:14+09:00",
+          "title": "도쿄 핵심 6구 중고 아파트 호가 인하폭 8.5%, 리먼 사태 직후 8.1%도 넘어섰다",
+          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5WRnA1UDl4blY5aFRFZUEzX19wUUdSRmtOMndqRVlOUGlvMm1XcWlRTGJjN1gtaDlrOVdPb1dSamVwQmU4Y1pkS2RaZ2tQTlFadEJTZnFB?oc=5",
+          "source": "위키트리",
+          "pub_date": "2026-12-22T09:02:00+09:00",
           "category": "부동산"
         }
       ]
@@ -272,87 +272,87 @@
       "name": "산업/기업",
       "articles": [
         {
-          "title": "12월 중순 수출 789억달러 역대 최대…절반이 반도체",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSTNTNFRtZndreGdPVjZhQlM1MTdKb1lFbHVaQnRSWlYzRUlCUF9RVTF4V0J1Z0w4RFY1M00xSXRhZENZMmVUc09ZRTBMN0pfdnlDZEluUTV2T2k1VmpQdlkxYlZtU2JwS2tnOHJtSHpiQWNLWDFPWGdqVHp5NV9BTWhsSkpOZw?oc=5",
-          "source": "미디어재단 TBS",
-          "pub_date": "2026-12-21T10:49:00+09:00",
+          "title": "미국의 대중국 반도체 수출 규제 강화에 아시아 반도체주 하락",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yVUZmVjhrdkZqdGJLd0dQTFlNYlk3cUpJN0xJYlkxMEVrcGt1WjZlWGMtRjJIOVpPRkZIM3NmSEo2SzJ0bUM0YmJtNG1odDRSeUhEbGplZWlQUWlsbG91ZHVfZU9waDRFQ3RXaUplNks?oc=5",
+          "source": "Investing.com 한국어",
+          "pub_date": "2026-12-22T12:25:00+09:00",
           "category": "산업/기업"
         },
         {
-          "title": "12월 1~20일 수출 788억달러…역대 최대 기록 경신",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LRzdFcnFLS01NeGI0MGwtR2h1SHdORkk1V1E2NTRGcV9wNFFUeXJfNnFuNEZoOEk0bnJ2YnlJenNUdHB3bmxsT3ZDOXJZRWZ4R2lLSXRVSmlILVpZV0huOWcwNk5Ham5aRXNmeg?oc=5",
-          "source": "뉴스토피아",
-          "pub_date": "2026-12-21T10:39:04+09:00",
+          "title": "기업 실적 보는 눈 달라진다…영업이익 신·구 기준 차이 공시",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB1QzJ0cnJKMWZ3dzg3QmNpMjZHZ1FROU5yODFiTGkzMlAxZjR4MURMRXZJZ2FvZktWZ1BzeWtXV0g0bUQ1WGV2NC1aN2hGdmZhWHJVejZLcFFZRlhCU2NDVXJTMS1mLXNBalBGTW8xbmIzLVIz?oc=5",
+          "source": "조세일보",
+          "pub_date": "2026-12-22T12:06:24+09:00",
           "category": "산업/기업"
         },
         {
-          "title": "반도체가 끌어올린 수출…12월 중순 789억달러 ‘역대 최대’",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9tLWFLY1dYcmx1cktQcVB2aTZMTHpTUzZHcWNxWjM5dndJdXhkeTJ2YTRZYTBRRmoybDVva2ZaQ0RMaHpTOXV4V2NTSEZRMWFXbGd5NjM5XzAtSC1ISEF0bzJvUzIzcGlyTl9wWQ?oc=5",
-          "source": "뉴시안",
-          "pub_date": "2026-12-21T10:34:11+09:00",
+          "title": "'엔비디아 스캔들' 이후...미 의회, AI 반도체 수출 규제 법안 통과",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RVDhGWmRxYV9nYWxJbVJaTG5WeHpYaVBlbEJtTTFQU1cwZmF2RWloX1pvVW5iMUhzZHZLbmRFYUp0d3JzbUxaOWRyX0RNUUtTN0dNeGRadFktdVg2YUHSAWNBVV95cUxPQ0tnTm5EemRFUjVsMTZpWVNXUk81WXM2R3pNVGtqQkEyQ0J1ZlFaaE5fRm1aMnpQeXczdzlXTktscVVYS1JDQ2xQZzl6RExRSTFGZVBSS1JoTDRJcnh0ZHJoY2c?oc=5",
+          "source": "BBC",
+          "pub_date": "2026-12-22T12:01:31+09:00",
           "category": "산업/기업"
         },
         {
-          "title": "12월 중순 수출 789억 달러로 역대 최대‥절반이 반도체",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE52Sk1ESEVFYXlmdE41dEw5LUZRNW5iYlFGUGo1elkwUnI5UlZfQkstVjc5aUJhNl8zdC1ISXZYVlFqaVR5NVNxSUpJZ0M3SkowRHNYLU51OWdFR3BBY0hlT29aYklYOG5oS2w4N1dVNGhPUk8zWnfSAXZBVV95cUxOX3pMbVRXS2NyS21XZnB0MFBPREkwbExyek5ESU9IRlAxaXpPTXpyVDFqUm1CR1IxUGVNa2c0bVh1bm1MTjVWTkhQbVctVzFONXZIaDdnZms2d0dINlViTHNNeUtIQmQwaFd2RVJMVF9GN2cycEJn?oc=5",
-          "source": "MBC 뉴스",
-          "pub_date": "2026-12-21T10:33:18+09:00",
+          "title": "멀어진 '1만피'…美 반도체 수출 규제에 커진 불확실성",
+          "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5YVjVuNnBIYjlZMVk0RmducVFvSlpuNkM4YkRfcGJoZTl3Q2J1N3d1S1VVLTlrS0VNZGFKeE1yYTk1TnJ5NzFHSmlkUW92Wms?oc=5",
+          "source": "딜사이트",
+          "pub_date": "2026-12-22T12:00:16+09:00",
           "category": "산업/기업"
         },
         {
-          "title": "美상원, 中 반도체 수출통제법 만장일치 가결",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10ZmVKQU5pdUU2ZnNybGppQk5lQ3R0Y1E2U1ZfZ2VYX2ZYXzZ3NGQ2WmZqMF9SaHNlMTNnT1YwT0s3RXM5V052MFZ6cnNXZUJiWF9tdGZ2UzEyRVZvRlVvVlplTTgxaEhOV0pSb1UwTljSAXRBVV95cUxPbFhGa25wZ1g0eVNvQ0dSVlBETzJmSjRNY191cmpIbFhibnZFNG5rMUVBbTJseV94MHpJR3dnTGxQSmQ4VlNsNk1udVRkVlF3ZTkweUsxNjB5Z1pKSFhmN0hLSlFlekdJYVl2d2Fyc0l4TFZ5MA?oc=5",
-          "source": "IT조선",
-          "pub_date": "2026-12-21T10:31:23+09:00",
+          "title": "美, 대중 반도체 수출 통제 강화…삼전·닉스 中공장 투자 전략에도 '변수'",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9mNEprLVQ5b1piZlp3VThJd2dOZEl1ZzBpb091aS1PcG53YXhiWEVWOWxiWjY3VkUwM0JZRl9yejBzdFMtWEU3aDJWckRnLS1qMnN6VldLZUhvc2FGOUFWTtIBeEFVX3lxTE1wTzhiS09TbEZyV3pDaGltMVpqWUo0dXY3em9QYnVIVmZLSlhPS2R4RENySVRKN0FSNUUzcjdKQWVKWVZnWVRidW9zRjl3aGRxaVhEZVZwNWJ1dWZLc3lWcGdHcVBwb0tVN3ZkaW9XNTl6MVE0WGpKaQ?oc=5",
+          "source": "뉴시스",
+          "pub_date": "2026-12-22T11:45:17+09:00",
           "category": "산업/기업"
         },
         {
-          "title": "코스피 5,200 돌파하며 상승 출발…삼성전자 강세, 반도체 수출 주목",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1udkdhS3k4aXdKZUs0YWhkSWdhOGpJXzkySUdHZXBJWTFHR0RzanVHZXpPVkZuMnpXZUdGR0xPd3JoQTYySS1wY0dNTl92Z1dTQ29mRnkxQVJhQ2NkRjFCdVZZYzRHMms?oc=5",
-          "source": "제민일보",
-          "pub_date": "2026-12-21T10:24:45+09:00",
+          "title": "코스피, 美 반도체 수출규제 충격에 1.49% 하락…5,210선 후퇴",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1mMlVtVnZ0OFV6aW5vN3djanQ0Q2RTdDd0UFJQdnp0SXM5Vmx1N1hFLXdudUlyM3JMRGxKLXladTRLMUZROGp0UDRwcXZqVWNmdXJncldwUkRpOG9raVdxVFFqVm5feDJNa2tITlNOQXrSAXRBVV95cUxNNlhOR2poTjVEZTVkRTAtakR6WWdHWUNlSGhraEZOYXV1amJMNGhndVVCcUFlOE1Hc0huUGNqUk1nYlNSWUpEaU04N2lZdk5XUGRoNWlTRURnZXF5M2tYTFRtVUJsVDJjZzVHdGFnVGQ0M0dxSQ?oc=5",
+          "source": "산경투데이",
+          "pub_date": "2026-12-22T11:41:10+09:00",
           "category": "산업/기업"
         },
         {
-          "title": "美상원, AI칩 대중 수출통제 강화법 통과…韓기업도 영향권",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE14TkQxNXliZ2dDcTJrNXdEVHVzM1hIS29KcDFEM3g4NFVWSk5DUG9PT2VjOEhBbFhEU28zbWJZYkJhRFRqU3J1clF3WXVHQWtOV195SnBFZ0RHVDlIZnh3WWVLNnhjajQ20gFuQVVfeXFMUGRJYkRwb3pMaHZRYVZrYkxISFVBNGJUaXVUMUVPMGRoXzhaX05tUlNOQW9URXQtNVczUUVudkpoM2x1cnc2dURXQnBYZlkxOG4xeFJfLUdBWVpVbEpHam1SWmw4Tll6RndnT1FZQ0E?oc=5",
-          "source": "머니투데이",
-          "pub_date": "2026-12-21T10:24:43+09:00",
+          "title": "엔비디아發 수출통제 후폭풍…삼성전자·SK하이닉스도 ‘촉각’",
+          "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBHamxrRF9jUGd1M3pPRy1rTzBlMXE2TENFd2x4T1NzZ3BiZVJsTkpNMkZONmdrbDlUVm1JWUFBTFBpTEhkUE9xNXh6SzBTS0MwY1hvQ1U5c3JVTmpvTkdmaElEM08?oc=5",
+          "source": "매일일보",
+          "pub_date": "2026-12-22T11:36:07+09:00",
           "category": "산업/기업"
         },
         {
-          "title": "12월 중순 수출 789억달러 ‘역대 최대’...반도체 237% 급증",
-          "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHN3NtZGFJR3pRV1RsTTlyV2tRWjJud0sxMGU1U2dWc0U3T2Y3VFJ1aVJpajc1cTFNWDlPTU1ac2pnUVYtaUZ4THJFRU9OVDFkN2R6UDdB?oc=5",
-          "source": "중앙일보",
-          "pub_date": "2026-12-21T10:24:21+09:00",
+          "title": "中 관영매체 \"美 반도체 통제 압박에 韓 자율성 지켜야\"",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1qRmxsTVNHN01aZFlvcDVaQmRxYUNuZVc5Y29GVjZiaFlqSDVmMVpQTmpXVU9FMF84MTBHT2tQcWhCb1V5aVVKVzh3aUpqaDNDSkpDMHVsVkFUV2ljeWVKanI4SU9Ca0QyTkdmX1l1V2N5QQ?oc=5",
+          "source": "KB Think",
+          "pub_date": "2026-12-22T11:24:48+09:00",
           "category": "산업/기업"
         },
         {
-          "title": "\"또 갈아치웠다\" 12월 수출 789억달러 '역대 최대'…반도체 237% 급증, 무역흑자 288억달러",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhMVZVNGNNU1RDUlFMd1pmSXY3NE5xMnRBSnpra2hzZjJnSTcwQUpQdV80QXhfQ0h3cklTWWRId0trdUUxeXZ1bUhMT1FrTWEyWVJBM3Q4ZmdzdkFvOGhCNC0zTGQ1ZU9U?oc=5",
-          "source": "Queen 이코노미퀸",
-          "pub_date": "2026-12-21T10:24:17+09:00",
+          "title": "반도체 수출 호황에…정부 \"올해 3.8%·내년 3.9% 성장\"",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5Ic3laTEFOU25uU2pQN0F6dXJCSzJCR3JJQW9YYWY2VFBIcHM3elRldzFWNXI3SUU4NjExUlUzLXdJbkJhSUJ2cFlidE1zam9iUlNWYVRNS2FZMWE4aU9ZODNiSlg5cnV2Q2EybkJlTdIBc0FVX3lxTFBmQklFNzE2OEt1OGhfYkhVSEJEUFJnN2dUZTYxYjJSQ19pa0tlTFBmdWo5TXpRcHU4M3BDZ1FQZWV2SlVDdDFnVXNDeW5qazlxNU1ELXotdWFUSXJQWTlHVHR1a05kNlZuZTVIclRIVGpVdUU?oc=5",
+          "source": "뉴스웍스",
+          "pub_date": "2026-12-22T11:24:14+09:00",
           "category": "산업/기업"
         },
         {
-          "title": "12월 1~20일 수출 789억달러 역대 최대…반도체 237.3% ↑",
-          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fVUJ5YzhvdmFLVVFwQlN0Zi1MUGQwY2lhYkRvTl9INFBGSTZXb1BDRnU0VXhoYk9aTkczVVN6LVltMDYwaDl5V1dVa1ptQlN5NkE3djU0Y3pHUdIBVEFVX3lxTE1Dc1BTOGR6TXIwZ1BfUWJhQUhJb1pkbzE1Sk5YVGFUWDRWX3lxcnBob19NT2FLQ1JsNFRla19TZXhmX0ExWkw5bzNuemRvaFlsODRwMw?oc=5",
-          "source": "더팩트",
-          "pub_date": "2026-12-21T10:23:49+09:00",
+          "title": "반도체 수출 호조에도 주가는 혼조…보유주식 매도 고민된다면",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfYXR2RlNHeHhMS0FxY0dmb2xacDA4RGlhanF5X3N1Z2hNTFBicUlicjlEcEl3WUtra2l1SWVXSnUwYzV5UlRmTHF6NFZKM1dsZEEyN1Z2TUJ2MFg0OWZ5Ng?oc=5",
+          "source": "아시아경제",
+          "pub_date": "2026-12-22T11:23:00+09:00",
           "category": "산업/기업"
         },
         {
-          "title": "12월 중순 수출 789억달러 역대 최대 … 반도체 비중 절반",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00c2IwV0ZPWjVGa0JHczFjUTZnay1fZ1h1WXJDakltSFUtXy1GZmpXLU5DdkV1M2xudExwTEJzVnFPNS1JX3ZrVTlRX3JvYzJCUVBvWEpxejhCVnZ5a1daamZIVzZvQWpLeThF?oc=5",
-          "source": "파이낸셜신문",
-          "pub_date": "2026-12-21T10:17:15+09:00",
+          "title": "[쇼츠] 美 반도체 수출통제 강화…한국도 불똥",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1IcG1LVTJ1QVV5aG9QWVZ4T0gzVDN1OGNVNUw0TVp5WHMxaWRGSkNfalM4SmV1ek9QZlJHLWtJcVI0UmlweXo3b2RrTUtRZjRkblFQZTNLMmtGdw?oc=5",
+          "source": "브릿지경제",
+          "pub_date": "2026-12-22T11:22:00+09:00",
           "category": "산업/기업"
         },
         {
-          "title": "\"신기원 수출\" 12월중순 789억弗 역대 최대…절반이 반도체",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBZc1J1WmdzSHdPdDNaWHlCZlhwZG5Oa3FxTXZaaFpwc3hrejU5Rm11NWU3eDB6ODlVUjFUVTZNVjJiTHh3UEFRc1pPQjNRLXgtWkZqRm1CWkNVQU1KdlV1aTZrXzdaSWkxaHpHS1RR?oc=5",
-          "source": "서울이코노미뉴스",
-          "pub_date": "2026-12-21T10:14:00+09:00",
+          "title": "美, 반도체 中 수출 더 조인다…삼성·SK 영향권",
+          "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE50eC1na0NLZzZyQ04tM0ZsaUdmVzF5eWpTOF9namVNLWV5SGFFOGdoTkVuRlE3OV9yVWh6aFkyZkgwMGxEX3JRbkJEU1B6NGdaZ0tr0gFYQVVfeXFMTVBpdmVxWjFqWmI3cjhucHFGN3NXb21rNjRCOUlnQ1ZtN3NoUTV4U3BHOGRtMjBNY1VZYkRJdXhELWZPOXpqRk9iSlZGOUJNdTBJM1hwU1RTaw?oc=5",
+          "source": "SBS Biz",
+          "pub_date": "2026-12-22T11:22:00+09:00",
           "category": "산업/기업"
         }
       ]
@@ -361,87 +361,87 @@
       "name": "고용/물가",
       "articles": [
         {
-          "title": "[사설] 장애인 고용 외면하는 인천의 부끄러운 민낯",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ld0p0SWtDSlA3YTd0S3Z5Q2pQT2FHNWR2RHA5eDVwTnlpQ3dROUVCNDQxRnk2d3RLYjBRZENDakZ1aHc4eXJGRzVac1A4cS00SjNoZ0RaYXJ2U0FMbEVfd3JOS2dGU2RYdk9wQw?oc=5",
-          "source": "복지투데이",
-          "pub_date": "2026-12-21T10:19:22+09:00",
+          "title": "생산자물가 넉 달 만에 하락… 농수산·공산품·서비스 동반 내림세",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1Yd1NRVXctY0dUS0U1RU8zVDF2ZVM1d3ByOUdIS2tuclFzZU9YM254aHJ5ZWdoX3U5ZU12MEVUU3RMQ2dRMXBJMzNDNjVXV091?oc=5",
+          "source": "문화일보",
+          "pub_date": "2026-12-22T11:43:50+09:00",
           "category": "고용/물가"
         },
         {
-          "title": "\"한끼 1만원 이하 식당 어딘가요?\" 거지맵 확산에…서울시도 나섰다",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQR0xITEZPQW5STW01ZjU5YlFLZVZfV0ZTbDZvUDAzUzd5Q2Fxb2Y4djlKMVdWR2RLYlFiUkZRYnR4bFpBSF9zT3dHWDhuQXlLdDk3MlUtdHE3a200LWtXMExkaU9VcG1XRkJPNDJQdnhYSTlRTzdkUUdhdmhPd3JFNQ?oc=5",
-          "source": "이데일리",
-          "pub_date": "2026-12-21T09:59:20+09:00",
+          "title": "[긴급진단] “일자리는 늘었는데 청년은 없다”…통계로 보는 청년고용의 역설",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82cUhmNGxhbHp6ZnpaMkFTZDV3VGsxOHNWMkpsWlhwY0U0TnhkNFJrMFcwQmg3WnFoQ0RpNkhYSHVwaVNsb1JHaThRbVJ6UUZQcFJ0MzRJbkdQaGlMZXpUaWdvMllWNGpVNGU5TEh3?oc=5",
+          "source": "일요서울i",
+          "pub_date": "2026-12-22T11:41:41+09:00",
           "category": "고용/물가"
         },
         {
-          "title": "물가 대표 품목서 땅콩은 빠지고 마라탕은 들어간 이유 [경제용어사전]",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE53X3BkQVlNWXJoOXcwQjlXUzBZMWtqc2N3a3F0VEZ4RFN5QjVkR3YtRDBHVWI1Q1Zuel9ZWXZMUDdrUFVEa2F6WnhJeFltc3JacUVRWWljUzhlSldBSjJVYm02bUQ4dDdzdEhxVGd3?oc=5",
-          "source": "더스쿠프",
-          "pub_date": "2026-12-21T08:48:05+09:00",
+          "title": "월가 전문가 \"물가 상승 품목 많다고 추가 금리 인상?…역사적 경험은 정반대\"",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9YU1JqOVZIZld1TklTaXBXdzFRSDU4VmFqaEV2YW1hNk9vT3hHejdPeThPZW56YmRKcDJNU2taWGFDR3ZRanlzTWtsS2w5cTVQZVhOOVJMcGd4Sm90QkhFbEs0Sk1yXzh1RmNpLWhMRXc?oc=5",
+          "source": "연합인포맥스",
+          "pub_date": "2026-12-22T11:41:02+09:00",
           "category": "고용/물가"
         },
         {
-          "title": "국가데이터처, AI 구독료 물가 첫 반영·집세 비중 10.52% 확대",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ONEdfWk5mMnBDdDEyNXBIZG1vbUgzSmlfcm9YSUwyaVVIRXcyTm5vdUh5R2FWQV9aRExzdDBlWm1tRXkzeHlmQVVYTGluYzZ6enJQLUh4MFpVck9vQ3BrV3Job0ZRWG41Y3AtZDVn?oc=5",
-          "source": "뉴스후플러스",
-          "pub_date": "2026-12-21T07:30:00+09:00",
+          "title": "'금리인하 기대' 미 10년물 금리 5달만에 최저…유럽국채도 랠리",
+          "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5zZmxXVkE1NjhvdEx4ME1YTHhtSjNBM3JHckRFa1I0b0RvV3VhTllkRlc2LWFEVVo4bFkyVXV2MENkQk1lZFhaQ3UtNUZ3LUF0?oc=5",
+          "source": "매일경제 마켓",
+          "pub_date": "2026-12-22T11:32:20+09:00",
           "category": "고용/물가"
         },
         {
-          "title": "[사설] 장애인 고용의무 나아지고 있지만 더 속도 내자",
-          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKa3ZmWktCVld1dTAwaEVKTE9rUFFVb1ZtZk82WXJjNDUtZTRzUW12SExzLVF2ZnlJYzNweHZ3bnloSnRfU0RHTE9vOE9rS1VMWTVJUmM4TE5TUXBEX1phZng1S3NCWEhoTXg1T1RB?oc=5",
-          "source": "충청투데이",
-          "pub_date": "2026-12-21T06:00:00+09:00",
+          "title": "[트렌드] 물가지수에 들어온 밀키트, 즉석식품과 '식탁 경쟁'",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OZmJRcktmTTNjMjlMQ0cwZjd0ZWpocTFPa2paaXlka3l2OWJ5R3U5RnhmeU1lQnM3eVNHRDhNOGdZRFdUMDl3eXlnZHR5akZrSUF6cHpmZjZUTHQ1X2hwdWlyZXN5OW9rVTBZTUxvTXZzdElG?oc=5",
+          "source": "파이낸셜포스트",
+          "pub_date": "2026-12-22T11:23:29+09:00",
           "category": "고용/물가"
         },
         {
-          "title": "청년인구 775만명…4년 새 8.7% 감소",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Vd1FDWnRXV2I0aHBxQUs1MVdaeEo5X1BJMzMzcVp4OEJkeG1tb3U2MWxjY0JIc3JEQW5VcEMzeHQ3Nml3dGpOU29kVUMwd3p3T3BjWTlkWTZ2YjBxVlBlTXZxRGhyRFd2bnBrMw?oc=5",
-          "source": "데이터포커스",
-          "pub_date": "2026-12-21T05:30:45+09:00",
+          "title": "20대 고용률 70.2% 전국 1위인데… 제주선 석 달간 255명 순유출",
+          "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TZ3hsUXB5Ylk5MXBMRkl5TmpJRHYtdjdnWVFuQVp4bHk0UHF0WEpobWxGZEdsX0ZYT1FwYlB4ZFRndTl1RFA1MGZIc1BMNTNDb01qd1lJVFJIUQ?oc=5",
+          "source": "파이낸셜뉴스",
+          "pub_date": "2026-12-22T10:57:40+09:00",
           "category": "고용/물가"
         },
         {
-          "title": "유로존 11월 물가 3.7%…에너지·서비스가 상승분 3.07%p 차지",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rVXVzS29XbmhPUGh0WU45Zkstd1J1cW15SEVDTEtBejZrd3A4MEQ4VkVmbmN6em05UU1tb2tOX0hZOHRyQmROOTF6TzZIRjB6RmtqOE9VVG84YkI4YXBTMmNDWU9YSTA?oc=5",
-          "source": "제민일보",
-          "pub_date": "2026-12-20T23:14:38+09:00",
+          "title": "유가 내리고 증시 식자 생산자물가 꺾였다…\"물가 부담은 여전\"",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzRUFaSTEtYzgyY2U1NVZMR0Nsb3VGcGFsWWdud3NjekNZYUJIZjhteWRIR29WVFlkbzRPZ1N3Yi1UNlFacHJnUXdiSkZOc0RuUEJZSjc3Q2tUZ0c2MWg0a2FPdFpaVDBsQVMzTU1R0gFzQVVfeXFMTmh0d3FGTlJ2cUNBdk1CU0dzNkxtZ3pkSDdQX0RTRG1YeFU4RnJWcWlqT0JpT085YjNDMmQxc0NYX3dkMGhJcDVnUzhGTU1DLWlYcnA3ZFZQRU1HRnlZUkpqM25VVk1CaFpfRVRCQTJMaFBxOA?oc=5",
+          "source": "한국일보",
+          "pub_date": "2026-12-22T10:45:00+09:00",
           "category": "고용/물가"
         },
         {
-          "title": "정년연장 추진단 출범 예고…청년 의무고용률 상향은 미정",
-          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rbVRhRmN2QUhHREg1T0pfUElXYmxRdWRyT0ttOFRtbnlOamY3bzBUYm5fNmZMdE1nWFpIRmgyc2tQMXJ3U3RvYXhuOHdOa2V5UWxIYk93TS1PeVRTMUNlZA?oc=5",
-          "source": "제주교통복지신문",
-          "pub_date": "2026-12-20T22:15:19+09:00",
+          "title": "2025년 기준 소비자물가 개편…구독·전기차 품목 늘고 전·월세 산출 바뀐다",
+          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaR3FOemxUQUg1RXdvVG50Y05zZmxYcGdJQ1ppYVNIVTNTYnZkS0xTNDdDR0VDbFotM3d1RXJSUF9WUkdwRUM5QklJZzRvMUhoa3c0VWlhOWVDZ1Y4NHl5N1JXTDFNWmVL?oc=5",
+          "source": "데일리팝",
+          "pub_date": "2026-12-22T10:33:00+09:00",
           "category": "고용/물가"
         },
         {
-          "title": "한국은행 연구진, 물가 2% 복귀에 약 10분기…2028년 하반기 예상",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBDaWV2SmdrcFN6TWNrUFZjdkxreERrYkRYWU9BS1VvLUEyRUxZdkxCa0pUODkzdENSeEo3VE9pZ2RJRkowOFJDTDZxYnRSWnNfSnIySlJZOEZ6d05aeXhCNHAwX3MxRXM?oc=5",
-          "source": "제민일보",
-          "pub_date": "2026-12-20T20:32:35+09:00",
+          "title": "11월 생산자물가 넉 달 만에 하락…비용 부담 여전",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FVTZZd0ZvWUhxZy1aM0tpQnZSLXNxc29HQV8talN5ZEZsSThjUEwta19BWklhOWwxRTBJMTZ2enVpQ2h4dEpzand3bERQdi1iaTFNOWRlLXZNMFVtS2tOVnpBRkpkeVBDdXVLYQ?oc=5",
+          "source": "스페셜경제",
+          "pub_date": "2026-12-22T10:30:25+09:00",
           "category": "고용/물가"
         },
         {
-          "title": "정년 65세 논의 속 청년 의무고용률 3% 제자리",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15R0JYMlNEbmRmQXR1WXZLU2xXLUhDcUtjNFZDVGZLM0JlWm9hMF9abDF0RlBQVkJtcXZ4ckVpVDNLRVR1N2FuNVZ5VzdrZmRVRzRaRHE5V0QzOWNpSlV0VUp5bnJKSjAw?oc=5",
-          "source": "뉴스경남",
-          "pub_date": "2026-12-20T17:12:52+09:00",
+          "title": "생산자물가 4개월 만에 하락…소비자물가 상승 압력은 여전",
+          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5GekkyWm53b3FXYmZ1Q1E5WXM4amJka3YtYmlRMUZsZ0RwajRGMEhTS3BWalJKUFZHdjEwQTdCWk1Vb3hhQ25ZTGY2emZ4azM4aUhfQzBOQUl6c1gxYUtpTElQNFNqYmtsMXVF0gFvQVVfeXFMTy1OY1JKa1lmeFlYQ0hSNld2eW9ScDJLMGoxZmlVR0R0Ync5ajk2TG81NnZNRG4zSjh4ZkxkUmJDUFRpVHg1cEFTZ0JkWmFLbFR3R0htRGh1eUhLSURCVG9ULVVtcDltclBoazNIUXA0?oc=5",
+          "source": "더퍼블릭",
+          "pub_date": "2026-12-22T10:24:49+09:00",
           "category": "고용/물가"
         },
         {
-          "title": "‘장애인 고용의무 손 놓았나’⋯장수·순창·남원 장애인 고용의무 불이행",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NX3JFd3NVSXEwOVJoQlpGcEtJRF9EdFNYM19QMU9VdkpNVnRBUzFKbU04dENjMkRnLWVYazRBeUFhWUh5c0ZCTWF6dnk5X3FKVWg5WFlPNzFHVzZranZyemxBVVJRTkkzSGtr?oc=5",
-          "source": "전북도민일보",
-          "pub_date": "2026-12-20T17:00:00+09:00",
+          "title": "한은, 생산자물가 4개월 만에 하락…\"소비자물가 상방 압력 지속\"",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FM3dkQkZkV2k0SzBDTExnWmxKX2RaN0FIazFwc1lmc1VhZWNkUEhMajlyUW9EVTlSeGZGbWZScXlrNXNwU2ZQTzM2YXlBeWQ3TnZROVNnbkRqb2lpUGNmSFFiOG1vdzJkS3dsbQ?oc=5",
+          "source": "파이낸스투데이",
+          "pub_date": "2026-12-22T10:03:22+09:00",
           "category": "고용/물가"
         },
         {
-          "title": "정년연장 수혜 대상 10년 뒤 60만명...청년 의무고용률 상향은 내년 재논의",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9KLUg1LWhBdmY1NEl2Nkx1VFdmMXVtUlZVVG5mS20zQlc4aXFvX1d6R0ZBaVMzMmZfd2pSUUhCTGd4dnNsS21OOEU4bWNsb0c1VXo5QVp3cVlvR1hXZXgydE9R?oc=5",
-          "source": "미주중앙일보",
-          "pub_date": "2026-12-20T15:34:00+09:00",
+          "title": "한국은행, “물가 안정 2028년 하반기”…기준금리 3.25% 속 대출이자 부담 더 길어진다",
+          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kMEk5cEV5ODlkcHptNFU1OG83WlMyRjMzQkhWTHBiZC1JQnRYNUdSS0I5UlZ2UDlqZXRBU3ZyNUJ1bmNGY3QtdEFpVElmZkFtNDNWbjdTZXA4bEdkVFZHWW5PcGRUZHpYek9JRGowQWk?oc=5",
+          "source": "미디어써치",
+          "pub_date": "2026-12-22T09:51:48+09:00",
           "category": "고용/물가"
         }
       ]
